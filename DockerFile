@@ -1,15 +1,8 @@
 FROM neo4j:5
 
-# Set login
-ENV NEO4J_AUTH=neo4j/password
-
-# Allow external access
+ENV NEO4J_AUTH=neo4j/YourStrongPassword
 ENV NEO4J_dbms_default__listen__address=0.0.0.0
 ENV NEO4J_dbms_connector_bolt_listen__address=:7687
 ENV NEO4J_dbms_connector_http_listen__address=:7474
-
-# Optional memory tuning
-ENV NEO4J_dbms_memory_heap_initial__size=512m
-ENV NEO4J_dbms_memory_heap_max__size=1G
 
 EXPOSE 7474 7687
